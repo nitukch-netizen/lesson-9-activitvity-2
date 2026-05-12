@@ -1,0 +1,17 @@
+mytuple = ()
+print(mytuple)
+mytuple = (1, 2, 3)
+print(mytuple)
+mytuple = (1,'Hello', 3.4)
+print(mytuple)
+mytuple = ('mouse', [8, 4, 6], (1, 2, 3))
+print(mytuple)
+mytuple = ('p','r','e','m','i','t')
+print(mytuple)
+
+ntuple = ('mouse', [8, 4, 6], (1, 2, 3))
+print(ntuple[0][3])
+print(ntuple[1][1])
+print("sliced :", mytuple[1:4])
+for letter in mytuple:
+    print("Hello,", letter)
